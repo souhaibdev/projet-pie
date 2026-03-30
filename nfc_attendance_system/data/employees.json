@@ -1,0 +1,26 @@
+[
+    {
+        "uid": "08F4D2E1",
+        "name": "Bob Martinez",
+        "hourly_rate": 15.0,
+        "expected_start_time": "08:00"
+    },
+    {
+        "uid": "1452822175",
+        "name": "souhaib el mizzari",
+        "hourly_rate": 20.0,
+        "expected_start_time": "08:00"
+    },
+    {
+        "uid": "4188606463",
+        "name": "ibrahim el hicho",
+        "hourly_rate": 15.5,
+        "expected_start_time": "08:00"
+    },
+    {
+        "uid": "4188540927",
+        "name": "reda affelad",
+        "hourly_rate": 20.0,
+        "expected_start_time": "08:00"
+    }
+]
